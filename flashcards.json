@@ -1,0 +1,234 @@
+[
+    {
+        "question": "What does the difference operator do? What is its sign?",
+        "answer": "The difference operator returns a set containing elements that are in the first set but not in the second set.\nSign: '-'"
+    },
+    {
+        "question": "What is the result of {1,2,3} - {2,3,4}?",
+        "answer": "{1}"
+    },
+    {
+        "question": "What does the symmetric difference operator do? What is its sign?",
+        "answer": "The symmetric difference operator returns a set containing elements that are in either set, but not in both.\nSign: '^'"
+    },
+    {
+        "question": "What is the result of {1,2,3} ^ {2,3,4}?",
+        "answer": "{1,4}"
+    },
+    {
+        "question": "What does the union operator do? What is its sign?",
+        "answer": "The union operator combines all elements from both sets, excluding duplicates.\nSign: '|'"
+    },
+    {
+        "question": "What is the result of {1,2} | {2,3}?",
+        "answer": "{1,2,3}"
+    },
+    {
+        "question": "What does the intersection operator do? What is its sign?",
+        "answer": "The intersection operator returns a set containing only the elements common to both sets.\nSign: '&'"
+    },
+    {
+        "question": "What is the result of {1,2,3} & {2,3,4}?",
+        "answer": "{2,3}"
+    },
+    {
+        "question": "What is a subset? What is its sign?",
+        "answer": "A subset is a set where all elements are contained within another set.\nSign: '<='"
+    },
+    {
+        "question": "Is {1,2} a subset of {1,2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "Is {1,2,3} a subset of {1,2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "What is a proper subset? What is its sign?",
+        "answer": "A proper subset is a subset where all elements of set A are in set B, and the two sets are not equal.\nSign: '<'"
+    },
+    {
+        "question": "Is {1,2,3} a proper subset of {1,2,3}?",
+        "answer": "No"
+    },
+    {
+        "question": "Is {1,2} a proper subset of {1,2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "What is a superset? What is its sign?",
+        "answer": "A superset is a set that contains all elements of another set.\nSign: '>='"
+    },
+    {
+        "question": "Is {1,2,3,4} a superset of {2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "Is {1,2,3} a superset of {1,2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "What is a proper superset? What is its sign?",
+        "answer": "A proper superset is a superset that is strictly larger than the other set (A contains all of B but A ≠ B).\nSign: '>'"
+    },
+    {
+        "question": "Is {1,2,3} a proper superset of {1,2,3}?",
+        "answer": "No"
+    },
+    {
+        "question": "Is {1,2,3,4} a proper superset of {2,3}?",
+        "answer": "Yes"
+    },
+    {
+        "question": "(True or False) Union, Intersection, Difference, Subset and Superset work for lists only?",
+        "answer": "FALSE. These operations only work for sets, not for lists or dictionaries."
+    },
+    {
+        "question": "How do you obtain the minimum value in Python?",
+        "answer": "Use the `min()` function."
+    },
+    {
+        "question": "How do you obtain the maximum value in Python?",
+        "answer": "Use the `max()` function."
+    },
+    {
+        "question": "How do you get the length of a set or list in Python?",
+        "answer": "Use the `len()` function."
+    },
+    {
+        "question": "How do you sort a list in Python?",
+        "answer": "Use the `sorted()` function."
+    },
+    {
+        "question": "How do you add an element to a set?",
+        "answer": "Use the `.add()` method, e.g., `myset.add(element)`"
+    },
+    {
+        "question": "How do you remove an element from a set?",
+        "answer": "Use the `.remove()` method. If unsure the element exists, use `.discard()` to avoid errors."
+    },
+    {
+        "question": "What does the `in` keyword do?",
+        "answer": "Checks membership. Returns True if an element is in a set, list, or string."
+    },
+    {
+        "question": "What is an empty set in Python?",
+        "answer": "Use `set()` to create an empty set. `{}` creates an empty dictionary."
+    },
+    {
+        "question": "What is a frozen set?",
+        "answer": "A frozen set is an immutable set that cannot be changed after creation. Use `frozenset()`."
+    },
+    {
+        "question": "What happens if you do {1,2} & {3,4}?",
+        "answer": "You get an empty set: `set()`"
+    },
+    {
+        "question": "What is the result of {1,2} | {3,4}?",
+        "answer": "{1,2,3,4}"
+    },
+    {
+        "question": "What is the result of {1,2,3} ^ {1,2,3}?",
+        "answer": "An empty set: `set()`"
+    },
+    {
+        "question": "How do you convert a list to a set in Python?",
+        "answer": "Use `set(mylist)`"
+    },
+    {
+        "question": "How do you convert a set to a list in Python?",
+        "answer": "Use `list(myset)`"
+    },
+    {
+        "question": "What does `set1 <= set2` mean?",
+        "answer": "Checks if `set1` is a subset of `set2`."
+    },
+    {
+        "question": "What does `set1 < set2` mean?",
+        "answer": "Checks if `set1` is a proper subset of `set2`."
+    },
+    {
+        "question": "What does `set1 >= set2` mean?",
+        "answer": "Checks if `set1` is a superset of `set2`."
+    },
+    {
+        "question": "What does `set1 > set2` mean?",
+        "answer": "Checks if `set1` is a proper superset of `set2`."
+    },
+    {
+        "question": "What is the result of `len({1,2,3,3,3})`?",
+        "answer": "3, because sets store only unique elements."
+    },
+    {
+        "question": "What is the result of `{1,2,3}.add(4)`?",
+        "answer": "The set becomes {1,2,3,4}"
+    },
+    {
+        "question": "What happens if you use `.remove()` on an element that doesn't exist?",
+        "answer": "Raises a KeyError. Use `.discard()` to avoid the error."
+    },
+    {
+        "question": "How do you check if a set is empty?",
+        "answer": "Use `len(myset) == 0` or `not myset`"
+    },
+    {
+        "question": "How do you copy a set?",
+        "answer": "Use `myset.copy()`"
+    },
+    {
+        "question": "What is a powerset?",
+        "answer": "A powerset is a set of all subsets of a set."
+    },
+    {
+        "question": "How do you create a set with repeated elements?",
+        "answer": "The set will automatically store only unique elements, e.g., `set([1,1,2,2])` -> `{1,2}`"
+    },
+    {
+        "question": "What is the result of `{} | {1,2}`?",
+        "answer": "TypeError, because `{}` is a dictionary. Use `set()` for empty set."
+    },
+    {
+        "question": "Can a set contain a list?",
+        "answer": "No, sets can only contain hashable (immutable) elements."
+    },
+    {
+        "question": "Can a set contain a tuple?",
+        "answer": "Yes, as long as the tuple contains only immutable elements."
+    },
+    {
+        "question": "What does `set1 & set2 == set()` mean?",
+        "answer": "The two sets have no elements in common."
+    },
+    {
+        "question": "How do you clear all elements from a set?",
+        "answer": "Use `myset.clear()`"
+    },
+    {
+        "question": "How do you check if two sets are disjoint?",
+        "answer": "Use `set1.isdisjoint(set2)`"
+    },
+    {
+        "question": "What is the difference between `.remove()` and `.discard()`?",
+        "answer": "`.remove()` raises an error if element not found; `.discard()` does not."
+    },
+    {
+        "question": "What is the result of `set([1,2,3]) ^ set([3,4,5])`?",
+        "answer": "{1,2,4,5}"
+    },
+    {
+        "question": "What does `set1.union(set2)` do?",
+        "answer": "Returns a set containing all elements from both sets."
+    },
+    {
+        "question": "What does `set1.intersection(set2)` do?",
+        "answer": "Returns a set containing only elements common to both sets."
+    },
+    {
+        "question": "What does `set1.difference(set2)` do?",
+        "answer": "Returns a set containing elements in set1 but not in set2."
+    },
+    {
+        "question": "What does `set1.symmetric_difference(set2)` do?",
+        "answer": "Returns a set containing elements in either set, but not in both."
+    }
+]
